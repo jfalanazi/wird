@@ -1,0 +1,9 @@
+{
+  // إعداد النشر على Cloudflare: تطبيق ثابت يُخدَم من مجلد البناء dist
+  "name": "wird-app",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
